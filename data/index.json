@@ -42195,6 +42195,90 @@
       "date": "2026-12-02",
       "path": "2026/12/02_night.json",
       "url": "https://www.abc.net.au/rage/playlist/wednesday-night-2-december-2026-on-abc-entertains/107431518"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2026-12-04",
+      "path": "2026/12/04_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-4-december-2026-on-abc-entertains/107461064"
+    },
+    {
+      "special": "Andy Taylor Tribute, Mike Love Tribute, New Music Show",
+      "timeslot": "night",
+      "date": "2026-12-04",
+      "path": "2026/12/04_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-4-december-2026-on-abc-tv/107461044"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2026-12-05",
+      "path": "2026/12/05_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-5-december-2026-on-abc-tv/107461062"
+    },
+    {
+      "special": "Story Time Special",
+      "timeslot": "night",
+      "date": "2026-12-05",
+      "path": "2026/12/05_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-5-december-2026-on-abc-entertains/107461046"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2026-12-05",
+      "path": "2026/12/05_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-5-december-2026-on-abc-tv/107461066"
+    },
+    {
+      "special": "Best New Music Videos",
+      "timeslot": "night",
+      "date": "2026-12-06",
+      "path": "2026/12/06_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-6-december-2026-on-abc-entertains/107461050"
+    },
+    {
+      "special": "The VAULT: 80s Country & Western",
+      "timeslot": "night",
+      "date": "2026-12-06",
+      "path": "2026/12/06_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-6-december-2026-on-abc-tv/107461048"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2026-12-07",
+      "path": "2026/12/07_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-7-december-2026-on-abc-entertains/107461054"
+    },
+    {
+      "special": "Best New Music Videos",
+      "timeslot": "night",
+      "date": "2026-12-07",
+      "path": "2026/12/07_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-7-december-2026-on-abc-tv/107461052"
+    },
+    {
+      "special": "Best of rage FIFTY Special",
+      "timeslot": "night",
+      "date": "2026-12-08",
+      "path": "2026/12/08_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-8-december-2026-on-abc-entertains/107461056"
+    },
+    {
+      "special": "The VAULT: 80s Country & Western",
+      "timeslot": "night",
+      "date": "2026-12-09",
+      "path": "2026/12/09_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-9-december-2026-on-abc-entertains/107461058"
+    },
+    {
+      "special": "Charts",
+      "timeslot": "night",
+      "date": "2026-12-10",
+      "path": "2026/12/10_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-10-december-2026-on-abc-entertains/107461060"
     }
   ]
 }

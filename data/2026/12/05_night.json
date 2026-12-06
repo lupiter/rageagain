@@ -1,0 +1,87 @@
+{
+  "title": "Saturday night 5 December 2026 on ABC Entertains",
+  "special": "Story Time Special",
+  "timeslot": "night",
+  "date": "2026-12-05",
+  "url": "https://www.abc.net.au/rage/playlist/saturday-night-5-december-2026-on-abc-entertains/107461046",
+  "tracks": [
+    {
+      "artist": "DAVID BOWIE",
+      "song": "Space Oddity",
+      "label": "EMI",
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "PAUL KELLY",
+      "song": "To Her Door",
+      "label": "Mushroom",
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "THE KINKS",
+      "song": "Come Dancing",
+      "label": "Arista",
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "EMINEM",
+      "song": "Stan",
+      "label": "Universal",
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "SLICK RICK",
+      "song": "Children's Story",
+      "label": null,
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "DOECHII",
+      "song": "DENIAL IS A RIVER",
+      "label": "Top Dawg Entertainment/Capitol Records",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "THE STREETS",
+      "song": "Don't Mug Yourself",
+      "label": "Warner",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "TENACIOUS D",
+      "song": "Tribute",
+      "label": "Sony",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "TOM PETTY & THE HEARTBREAKERS",
+      "song": "Into The Great Wide Open",
+      "label": "MCA",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "HEART",
+      "song": "All I Wanna Do Is Make Love To You",
+      "label": "Independent",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "BRUCE SPRINGSTEEN",
+      "song": "The River",
+      "label": "Sony",
+      "timeslot": "01:00:00"
+    },
+    {
+      "artist": "BJORK",
+      "song": "Hyperballad",
+      "label": "Polydor",
+      "timeslot": "01:30:00"
+    },
+    {
+      "artist": "REDGUM",
+      "song": "I Was Only 19",
+      "label": "Sony",
+      "timeslot": "01:30:00"
+    }
+  ]
+}
