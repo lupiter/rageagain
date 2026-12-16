@@ -1,0 +1,87 @@
+{
+  "title": "Friday night 18 December 2026 on ABC Entertains",
+  "special": null,
+  "timeslot": "night",
+  "date": "2026-12-18",
+  "url": "https://www.abc.net.au/rage/playlist/friday-night-18-december-2026-on-abc-entertains/107497870",
+  "tracks": [
+    {
+      "artist": "PANIC! AT THE DISCO",
+      "song": "I Write Sins Not Tragedies",
+      "label": "Warner",
+      "timeslot": "23:30:00"
+    },
+    {
+      "artist": "MUSE",
+      "song": "Plug In Baby",
+      "label": "Fest/Mush",
+      "timeslot": "23:30:00"
+    },
+    {
+      "artist": "REFUSED",
+      "song": "New Noise",
+      "label": "Shock",
+      "timeslot": "23:30:00"
+    },
+    {
+      "artist": "TENACIOUS D",
+      "song": "Wonderboy",
+      "label": "Sony",
+      "timeslot": "23:30:00"
+    },
+    {
+      "artist": "SMASHING PUMPKINS",
+      "song": "Tonight Tonight",
+      "label": "Virgin",
+      "timeslot": "23:30:00"
+    },
+    {
+      "artist": "AMBULANCE LTD",
+      "song": "Stay Where You Are",
+      "label": "Shock",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "USHER",
+      "song": "Nice and Slow",
+      "label": "BMG",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "702",
+      "song": "Where My Girls At",
+      "label": "MCA)",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "COUNTING CROWS",
+      "song": "Mr Jones",
+      "label": "BMG",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "COLDPLAY",
+      "song": "The Scientist",
+      "label": "EMI",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "UNKLE",
+      "song": "Rabbit In Your Headlights",
+      "label": "Mercury",
+      "timeslot": "00:00:00"
+    },
+    {
+      "artist": "PANIC! AT THE DISCO",
+      "song": "Lying Is The Most Fun A Girl Can Have Without.....",
+      "label": "Warner",
+      "timeslot": "00:30:00"
+    },
+    {
+      "artist": "PANIC! AT THE DISCO",
+      "song": "But It's Better If You Do",
+      "label": "Warner",
+      "timeslot": "00:30:00"
+    }
+  ]
+}

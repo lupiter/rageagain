@@ -675,6 +675,62 @@
     {
       "special": null,
       "timeslot": null,
+      "date": "1998-12-04",
+      "path": "1998/12/04.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981204.htm"
+    },
+    {
+      "special": "Online Australia Day special - Net Top 30 as voted by viewers",
+      "timeslot": null,
+      "date": "1998-12-05",
+      "path": "1998/12/05.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981205.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
+      "date": "1998-12-11",
+      "path": "1998/12/11.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981211.htm"
+    },
+    {
+      "special": "The Superjesus guest program rage",
+      "timeslot": null,
+      "date": "1998-12-12",
+      "path": "1998/12/12.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981212.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
+      "date": "1998-12-18",
+      "path": "1998/12/18.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981218.htm"
+    },
+    {
+      "special": "Slayer guest program rage",
+      "timeslot": null,
+      "date": "1998-12-19",
+      "path": "1998/12/19.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981219.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
+      "date": "1998-12-25",
+      "path": "1998/12/25.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981225.htm"
+    },
+    {
+      "special": "Best of '98 guest programmers",
+      "timeslot": null,
+      "date": "1998-12-26",
+      "path": "1998/12/26.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981226.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
       "date": "1999-01-01",
       "path": "1999/01/01.json",
       "url": "http://www.abc.net.au/rage/playlist/archive/1999/19990101.htm"
@@ -748,62 +804,6 @@
       "date": "1999-01-30",
       "path": "1999/01/30.json",
       "url": "http://www.abc.net.au/rage/playlist/archive/1999/19990130.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "1998-12-04",
-      "path": "1998/12/04.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981204.htm"
-    },
-    {
-      "special": "Online Australia Day special - Net Top 30 as voted by viewers",
-      "timeslot": null,
-      "date": "1998-12-05",
-      "path": "1998/12/05.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981205.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "1998-12-11",
-      "path": "1998/12/11.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981211.htm"
-    },
-    {
-      "special": "The Superjesus guest program rage",
-      "timeslot": null,
-      "date": "1998-12-12",
-      "path": "1998/12/12.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981212.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "1998-12-18",
-      "path": "1998/12/18.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981218.htm"
-    },
-    {
-      "special": "Slayer guest program rage",
-      "timeslot": null,
-      "date": "1998-12-19",
-      "path": "1998/12/19.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981219.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "1998-12-25",
-      "path": "1998/12/25.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981225.htm"
-    },
-    {
-      "special": "Best of '98 guest programmers",
-      "timeslot": null,
-      "date": "1998-12-26",
-      "path": "1998/12/26.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/1998/19981226.htm"
     },
     {
       "special": null,
@@ -17748,6 +17748,118 @@
     {
       "special": null,
       "timeslot": "night",
+      "date": "2017-06-02",
+      "path": "2017/06/02_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-2nd-june-2017-on-abc/9645552"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2017-06-03",
+      "path": "2017/06/03_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-3rd-june-2017-on-abc/9645548"
+    },
+    {
+      "special": "The Clouds",
+      "timeslot": "night",
+      "date": "2017-06-03",
+      "path": "2017/06/03_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-3rd-june-2017-on-abc/9645550"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-04",
+      "path": "2017/06/04_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-4th-june-2017-on-abc/9645542"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-09",
+      "path": "2017/06/09_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-9th-june-2017-on-abc/9645540"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2017-06-10",
+      "path": "2017/06/10_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-10th-june-2017-on-abc/9645538"
+    },
+    {
+      "special": "Bad//Dreems",
+      "timeslot": "night",
+      "date": "2017-06-10",
+      "path": "2017/06/10_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-10th-june-2017-on-abc/9645536"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-16",
+      "path": "2017/06/16_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-16th-june-2017-on-abc/9645528"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2017-06-17",
+      "path": "2017/06/17_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-17th-june-2017-on-abc/9645524"
+    },
+    {
+      "special": "Suggs from Madness",
+      "timeslot": "night",
+      "date": "2017-06-17",
+      "path": "2017/06/17_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-17th-june-2017-on-abc/9645526"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-18",
+      "path": "2017/06/18_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-18th-june-2017-on-abc/9645516"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-23",
+      "path": "2017/06/23_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-23rd-june-2017-on-abc/9645514"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2017-06-24",
+      "path": "2017/06/24_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-24th-june-2017-on-abc/9645508"
+    },
+    {
+      "special": "Best of the 90s",
+      "timeslot": "night",
+      "date": "2017-06-24",
+      "path": "2017/06/24_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-24th-june-2017-on-abc/9645512"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-25",
+      "path": "2017/06/25_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-25th-june-2017-on-abc/9645502"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2017-06-30",
+      "path": "2017/06/30_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-30th-june-2017-on-abc/9645500"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
       "date": "2017-05-05",
       "path": "2017/05/05_night.json",
       "url": "http://www.abc.net.au/rage/archive/s4664443.htm"
@@ -17968,118 +18080,6 @@
       "date": "2017-05-28",
       "path": "2017/05/28_night_2.json",
       "url": "https://www.abc.net.au/rage/playlist/sunday-night-28th-may-2017-on-abc/9645554"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-02",
-      "path": "2017/06/02_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-2nd-june-2017-on-abc/9645552"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2017-06-03",
-      "path": "2017/06/03_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-3rd-june-2017-on-abc/9645548"
-    },
-    {
-      "special": "The Clouds",
-      "timeslot": "night",
-      "date": "2017-06-03",
-      "path": "2017/06/03_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-3rd-june-2017-on-abc/9645550"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-04",
-      "path": "2017/06/04_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/sunday-night-4th-june-2017-on-abc/9645542"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-09",
-      "path": "2017/06/09_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-9th-june-2017-on-abc/9645540"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2017-06-10",
-      "path": "2017/06/10_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-10th-june-2017-on-abc/9645538"
-    },
-    {
-      "special": "Bad//Dreems",
-      "timeslot": "night",
-      "date": "2017-06-10",
-      "path": "2017/06/10_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-10th-june-2017-on-abc/9645536"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-16",
-      "path": "2017/06/16_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-16th-june-2017-on-abc/9645528"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2017-06-17",
-      "path": "2017/06/17_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-17th-june-2017-on-abc/9645524"
-    },
-    {
-      "special": "Suggs from Madness",
-      "timeslot": "night",
-      "date": "2017-06-17",
-      "path": "2017/06/17_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-17th-june-2017-on-abc/9645526"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-18",
-      "path": "2017/06/18_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/sunday-night-18th-june-2017-on-abc/9645516"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-23",
-      "path": "2017/06/23_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-23rd-june-2017-on-abc/9645514"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2017-06-24",
-      "path": "2017/06/24_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-24th-june-2017-on-abc/9645508"
-    },
-    {
-      "special": "Best of the 90s",
-      "timeslot": "night",
-      "date": "2017-06-24",
-      "path": "2017/06/24_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-24th-june-2017-on-abc/9645512"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-25",
-      "path": "2017/06/25_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/sunday-night-25th-june-2017-on-abc/9645502"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2017-06-30",
-      "path": "2017/06/30_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-30th-june-2017-on-abc/9645500"
     },
     {
       "special": null,
@@ -20483,6 +20483,202 @@
       "url": "https://www.abc.net.au/rage/playlist/saturday-night-29-september-2018-on-abc/10318180"
     },
     {
+      "special": "Alt-Rock Special on Rage",
+      "timeslot": "night",
+      "date": "2018-11-01",
+      "path": "2018/11/01_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-1-november-2018-on-abc-me/10442894"
+    },
+    {
+      "special": "Kira Puru on Rage",
+      "timeslot": "night",
+      "date": "2018-11-01",
+      "path": "2018/11/01_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-1-novemeber-2018-on-abc/10442882"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-02",
+      "path": "2018/11/02_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-2-november-2018-on-abc/10461628"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2018-11-03",
+      "path": "2018/11/03_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-3-november-2018-on-abc/10461640"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-03",
+      "path": "2018/11/03_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-3-november-2018-on-abc/10461656"
+    },
+    {
+      "special": "VAULT",
+      "timeslot": "night",
+      "date": "2018-11-05",
+      "path": "2018/11/05_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-5-november-2018-on-abc/10465310"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-09",
+      "path": "2018/11/09_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-9-november-2018-on-abc/10483160"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2018-11-10",
+      "path": "2018/11/10_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-10-november-2018-on-abc/10483176"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-10",
+      "path": "2018/11/10_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-10-november-2018-on-abc/10483182"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-12",
+      "path": "2018/11/12_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-12-november-2018-on-abc-me/10492696"
+    },
+    {
+      "special": "VAULT",
+      "timeslot": "night",
+      "date": "2018-11-12",
+      "path": "2018/11/12_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-12-november-2018-on-abc/10487642"
+    },
+    {
+      "special": "Hideous Sun Demon on Rage & New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-13",
+      "path": "2018/11/13_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-13-november-2018-on-abc-me/10492708"
+    },
+    {
+      "special": "Hideous Sun Demon on Rage, AusMusic Month & New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-14",
+      "path": "2018/11/14_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-14-november-2018-on-abc-me/10492776"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-14",
+      "path": "2018/11/14_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-14-november-2018-on-abc/10492722"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-15",
+      "path": "2018/11/15_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-15-november-2018-on-abc-me/10492804"
+    },
+    {
+      "special": "Hideous Sun Demon on Rage & AusMusic Month on Rage",
+      "timeslot": "night",
+      "date": "2018-11-15",
+      "path": "2018/11/15_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-15-november-2018-on-abc/10492794"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-16",
+      "path": "2018/11/16_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-16-november-2018-on-abc/10505926"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2018-11-17",
+      "path": "2018/11/17_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-17-november-2018-on-abc/10505942"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-17",
+      "path": "2018/11/17_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-17-november-2018-on-abc/10505956"
+    },
+    {
+      "special": "VAULT - Radiohead",
+      "timeslot": "night",
+      "date": "2018-11-19",
+      "path": "2018/11/19_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-19-november-2018-on-abc/10510630"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-23",
+      "path": "2018/11/23_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-23-november-2018-on-abc/10550424"
+    },
+    {
+      "special": null,
+      "timeslot": "morning",
+      "date": "2018-11-24",
+      "path": "2018/11/24_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-24-november-2018-on-abc/10550442"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-24",
+      "path": "2018/11/24_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-24-november-2018-on-abc/10550474"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-26",
+      "path": "2018/11/26_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-26-november-2018-on-abc-me/10555692"
+    },
+    {
+      "special": "Tia Gostelow on Rage & New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-27",
+      "path": "2018/11/27_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-27-november-2018-on-abc-me/10555708"
+    },
+    {
+      "special": "New Music Videos & J Award Winners 2018",
+      "timeslot": "night",
+      "date": "2018-11-28",
+      "path": "2018/11/28_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-28-november-2018-on-abc-me/10555726"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2018-11-29",
+      "path": "2018/11/29_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-29-november-2018-on-abc-me/10555750"
+    },
+    {
+      "special": "New Music Videos",
+      "timeslot": "night",
+      "date": "2018-11-30",
+      "path": "2018/11/30_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-30-november-2018-on-abc/10570722"
+    },
+    {
       "special": "New Music Videos",
       "timeslot": "night",
       "date": "2018-10-01",
@@ -20775,202 +20971,6 @@
       "date": "2018-10-31",
       "path": "2018/10/31_night_2.json",
       "url": "https://www.abc.net.au/rage/playlist/wednesday-night-31-october-on-abc/10442852"
-    },
-    {
-      "special": "Alt-Rock Special on Rage",
-      "timeslot": "night",
-      "date": "2018-11-01",
-      "path": "2018/11/01_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/thursday-night-1-november-2018-on-abc-me/10442894"
-    },
-    {
-      "special": "Kira Puru on Rage",
-      "timeslot": "night",
-      "date": "2018-11-01",
-      "path": "2018/11/01_night_2.json",
-      "url": "https://www.abc.net.au/rage/playlist/thursday-night-1-novemeber-2018-on-abc/10442882"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-02",
-      "path": "2018/11/02_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-2-november-2018-on-abc/10461628"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2018-11-03",
-      "path": "2018/11/03_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-3-november-2018-on-abc/10461640"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-03",
-      "path": "2018/11/03_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-3-november-2018-on-abc/10461656"
-    },
-    {
-      "special": "VAULT",
-      "timeslot": "night",
-      "date": "2018-11-05",
-      "path": "2018/11/05_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/monday-night-5-november-2018-on-abc/10465310"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-09",
-      "path": "2018/11/09_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-9-november-2018-on-abc/10483160"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2018-11-10",
-      "path": "2018/11/10_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-10-november-2018-on-abc/10483176"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-10",
-      "path": "2018/11/10_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-10-november-2018-on-abc/10483182"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-12",
-      "path": "2018/11/12_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/monday-night-12-november-2018-on-abc-me/10492696"
-    },
-    {
-      "special": "VAULT",
-      "timeslot": "night",
-      "date": "2018-11-12",
-      "path": "2018/11/12_night_2.json",
-      "url": "https://www.abc.net.au/rage/playlist/monday-night-12-november-2018-on-abc/10487642"
-    },
-    {
-      "special": "Hideous Sun Demon on Rage & New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-13",
-      "path": "2018/11/13_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-13-november-2018-on-abc-me/10492708"
-    },
-    {
-      "special": "Hideous Sun Demon on Rage, AusMusic Month & New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-14",
-      "path": "2018/11/14_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-14-november-2018-on-abc-me/10492776"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-14",
-      "path": "2018/11/14_night_2.json",
-      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-14-november-2018-on-abc/10492722"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-15",
-      "path": "2018/11/15_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/thursday-night-15-november-2018-on-abc-me/10492804"
-    },
-    {
-      "special": "Hideous Sun Demon on Rage & AusMusic Month on Rage",
-      "timeslot": "night",
-      "date": "2018-11-15",
-      "path": "2018/11/15_night_2.json",
-      "url": "https://www.abc.net.au/rage/playlist/thursday-night-15-november-2018-on-abc/10492794"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-16",
-      "path": "2018/11/16_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-16-november-2018-on-abc/10505926"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2018-11-17",
-      "path": "2018/11/17_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-17-november-2018-on-abc/10505942"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-17",
-      "path": "2018/11/17_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-17-november-2018-on-abc/10505956"
-    },
-    {
-      "special": "VAULT - Radiohead",
-      "timeslot": "night",
-      "date": "2018-11-19",
-      "path": "2018/11/19_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/monday-night-19-november-2018-on-abc/10510630"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-23",
-      "path": "2018/11/23_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-23-november-2018-on-abc/10550424"
-    },
-    {
-      "special": null,
-      "timeslot": "morning",
-      "date": "2018-11-24",
-      "path": "2018/11/24_morning.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-24-november-2018-on-abc/10550442"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-24",
-      "path": "2018/11/24_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/saturday-night-24-november-2018-on-abc/10550474"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-26",
-      "path": "2018/11/26_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/monday-night-26-november-2018-on-abc-me/10555692"
-    },
-    {
-      "special": "Tia Gostelow on Rage & New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-27",
-      "path": "2018/11/27_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-27-november-2018-on-abc-me/10555708"
-    },
-    {
-      "special": "New Music Videos & J Award Winners 2018",
-      "timeslot": "night",
-      "date": "2018-11-28",
-      "path": "2018/11/28_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-28-november-2018-on-abc-me/10555726"
-    },
-    {
-      "special": null,
-      "timeslot": "night",
-      "date": "2018-11-29",
-      "path": "2018/11/29_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/thursday-night-29-november-2018-on-abc-me/10555750"
-    },
-    {
-      "special": "New Music Videos",
-      "timeslot": "night",
-      "date": "2018-11-30",
-      "path": "2018/11/30_night.json",
-      "url": "https://www.abc.net.au/rage/playlist/friday-night-30-november-2018-on-abc/10570722"
     },
     {
       "special": null,
@@ -42363,6 +42363,90 @@
       "date": "2026-12-17",
       "path": "2026/12/17_night.json",
       "url": "https://www.abc.net.au/rage/playlist/thursday-night-17-december-2026-on-abc-entertains/107488916"
+    },
+    {
+      "special": null,
+      "timeslot": "night",
+      "date": "2026-12-18",
+      "path": "2026/12/18_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-18-december-2026-on-abc-entertains/107497870"
+    },
+    {
+      "special": "Best Music Videos of 2026",
+      "timeslot": "night",
+      "date": "2026-12-18",
+      "path": "2026/12/18_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/friday-night-18-december-2026-on-abc-tv/107497852"
+    },
+    {
+      "special": "Best of the Charts 2026, The VAULT: 1985 Movie Soundtracks, Best Music Videos of 2026, Aussie Songwriter Special",
+      "timeslot": "morning",
+      "date": "2026-12-19",
+      "path": "2026/12/19_morning.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-morning-19-december-2026-on-abc-tv/107497872"
+    },
+    {
+      "special": "rage Conceptually Speaking Special",
+      "timeslot": "night",
+      "date": "2026-12-19",
+      "path": "2026/12/19_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-19-december-2026-on-abc-entertains/107497876"
+    },
+    {
+      "special": "Aussie Songwriter Special",
+      "timeslot": "night",
+      "date": "2026-12-19",
+      "path": "2026/12/19_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/saturday-night-19-december-2026-on-abc-tv/107497874"
+    },
+    {
+      "special": "Best Music Videos of 2026",
+      "timeslot": "night",
+      "date": "2026-12-20",
+      "path": "2026/12/20_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-20-december-2026-on-abc-entertains/107497882"
+    },
+    {
+      "special": "The VAULT: 1985 Movie Soundtracks",
+      "timeslot": "night",
+      "date": "2026-12-20",
+      "path": "2026/12/20_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/sunday-night-20-december-2026-on-abc-tv/107497878"
+    },
+    {
+      "special": "Aussie Songwriter Special",
+      "timeslot": "night",
+      "date": "2026-12-21",
+      "path": "2026/12/21_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-21-december-2026-on-abc-entertains/107497886"
+    },
+    {
+      "special": "Best Music Videos of 2026",
+      "timeslot": "night",
+      "date": "2026-12-21",
+      "path": "2026/12/21_night_2.json",
+      "url": "https://www.abc.net.au/rage/playlist/monday-night-21-december-2026-on-abc-tv/107497884"
+    },
+    {
+      "special": "rage The More The Merrier Special",
+      "timeslot": "night",
+      "date": "2026-12-22",
+      "path": "2026/12/22_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/tuesday-night-22-december-2026-on-abc-entertains/107497888"
+    },
+    {
+      "special": "The VAULT: 1985 Movie Soundtracks",
+      "timeslot": "night",
+      "date": "2026-12-23",
+      "path": "2026/12/23_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/wednesday-night-23-december-2026-on-abc-entertains/107497890"
+    },
+    {
+      "special": "Charts",
+      "timeslot": "night",
+      "date": "2026-12-24",
+      "path": "2026/12/24_night.json",
+      "url": "https://www.abc.net.au/rage/playlist/thursday-night-24-december-2026-on-abc-entertains/107497854"
     }
   ]
 }
