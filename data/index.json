@@ -5932,6 +5932,62 @@
     {
       "special": null,
       "timeslot": null,
+      "date": "2006-02-03",
+      "path": "2006/02/03.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060203.htm"
+    },
+    {
+      "special": "My Chemical Romance Guest Program",
+      "timeslot": null,
+      "date": "2006-02-04",
+      "path": "2006/02/04.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060204.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
+      "date": "2006-02-10",
+      "path": "2006/02/10.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060210.htm"
+    },
+    {
+      "special": "Roots Manuva Guest Programs",
+      "timeslot": null,
+      "date": "2006-02-11",
+      "path": "2006/02/11.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060211.htm"
+    },
+    {
+      "special": "triple j's Hottest 100 Special 2006",
+      "timeslot": null,
+      "date": "2006-02-17",
+      "path": "2006/02/17.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060217.htm"
+    },
+    {
+      "special": "triple j's Hottest 100 Special 2006 (Part 2)",
+      "timeslot": null,
+      "date": "2006-02-18",
+      "path": "2006/02/18.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060218.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
+      "date": "2006-02-24",
+      "path": "2006/02/24.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060224.htm"
+    },
+    {
+      "special": "Kaiser Chiefs Guest Program",
+      "timeslot": null,
+      "date": "2006-02-25",
+      "path": "2006/02/25.json",
+      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060225.htm"
+    },
+    {
+      "special": null,
+      "timeslot": null,
       "date": "2006-03-03",
       "path": "2006/03/03.json",
       "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060303.htm"
@@ -5991,62 +6047,6 @@
       "date": "2006-03-31",
       "path": "2006/03/31.json",
       "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060331.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "2006-02-03",
-      "path": "2006/02/03.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060203.htm"
-    },
-    {
-      "special": "My Chemical Romance Guest Program",
-      "timeslot": null,
-      "date": "2006-02-04",
-      "path": "2006/02/04.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060204.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "2006-02-10",
-      "path": "2006/02/10.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060210.htm"
-    },
-    {
-      "special": "Roots Manuva Guest Programs",
-      "timeslot": null,
-      "date": "2006-02-11",
-      "path": "2006/02/11.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060211.htm"
-    },
-    {
-      "special": "triple j's Hottest 100 Special 2006",
-      "timeslot": null,
-      "date": "2006-02-17",
-      "path": "2006/02/17.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060217.htm"
-    },
-    {
-      "special": "triple j's Hottest 100 Special 2006 (Part 2)",
-      "timeslot": null,
-      "date": "2006-02-18",
-      "path": "2006/02/18.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060218.htm"
-    },
-    {
-      "special": null,
-      "timeslot": null,
-      "date": "2006-02-24",
-      "path": "2006/02/24.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060224.htm"
-    },
-    {
-      "special": "Kaiser Chiefs Guest Program",
-      "timeslot": null,
-      "date": "2006-02-25",
-      "path": "2006/02/25.json",
-      "url": "http://www.abc.net.au/rage/playlist/archive/2006/20060225.htm"
     },
     {
       "special": "Faker Guest Program",
